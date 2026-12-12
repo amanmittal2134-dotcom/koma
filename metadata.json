@@ -1,0 +1,6 @@
+{
+  "name": "KomaVault",
+  "description": "Personal AMOLED Manga & Manhwa library and dual-mode reader with CBZ/ZIP extraction, offline caching, and Supabase sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

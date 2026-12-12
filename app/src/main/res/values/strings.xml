@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">KomaVault</string>
+    <string name="vault_subtitle">Personal Cloud Manga &amp; Manhwa Vault</string>
+    <string name="continue_reading">Continue Reading</string>
+    <string name="your_vault">Your Vault</string>
+    <string name="search_placeholder">Search titles or tags…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_manga">Manga</string>
+    <string name="filter_manhwa">Manhwa</string>
+    <string name="add_content">Add Content</string>
+    <string name="resume_reading">Resume</string>
+    <string name="start_reading">Start Reading</string>
+    <string name="chapters_heading">Chapters</string>
+    <string name="sort_ascending">Oldest First</string>
+    <string name="sort_descending">Newest First</string>
+    <string name="offline_cached">Cached Offline</string>
+    <string name="download_offline">Save Offline</string>
+    <string name="settings_title">Vault Settings</string>
+    <string name="supabase_config_title">Supabase Cloud Backend</string>
+    <string name="empty_library_title">Your vault is empty</string>
+    <string name="empty_library_hint">Tap + to add a series and upload a .pdf, .cbz/.zip, images, or Cloud URL.</string>
+</resources>
